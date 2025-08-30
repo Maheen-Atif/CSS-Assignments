@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    background-color: rgb(230, 229, 229);
+}
+header{
+    background-color: rgb(79, 79, 199);
+    text-align: center;
+    color: white;
+}
+.first ul{
+    text-align: center;
+    list-style-type: none;
+    background-color: rgb(43, 43, 138);
+    color: white;
+    
+}
+.first li {
+    display: inline-block;        
+    margin: 0 15px;          
+}
+.second{
+    background-color: cornflowerblue;
+    padding-left: 5px;
+}
+.second h1,.third h1 , .fourth h1{
+    color: darkgreen;
+}
+.second p{
+    color: black;
+}
+.third{
+    background-color: antiquewhite;
+
+}
+.fourth li{
+    padding: 20px;
+    font-size: 20px;
+
+}

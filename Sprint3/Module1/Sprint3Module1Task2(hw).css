@@ -1,0 +1,86 @@
+body{
+    background-color: gainsboro;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+}
+section{
+    border-top: 5px solid yellow;
+    background-color: white;
+    padding:50px;
+    width: 320px;
+}
+.input{
+    position: relative; 
+    margin-bottom: 20px;
+    
+
+}
+.input input{
+    border: 2px solid black;
+    width: 90%;
+    height: 30px;
+    border-radius: 0px;
+    padding-left: 30px;
+
+}
+.input i{
+    border: 2px solid black;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 2px;
+    padding-right: 2px;
+    position: absolute;
+
+}
+.second{
+    display: flex;
+    flex-direction: row;
+
+}
+.second input{
+    width: 70%;
+}
+.drop{
+    border: 2px solid black;
+    width: 90%;
+    height: 30px;
+    border-radius: 0px;
+    margin: 20px;
+
+}
+.four{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+    height: 50px;
+    background-color: lightblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: aquamarine;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+a{
+    color: yellow;
+}
+

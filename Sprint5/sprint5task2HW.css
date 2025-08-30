@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(9, 9, 90);
+    padding: 30px;
+    gap: 30px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.pictureSection{
+    background-image: url(https://plus.unsplash.com/premium_photo-1667761634654-7fcf176434b8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 30px;
+}
+.pictureSection h1{
+    font-size: 50px;
+}
+.pictureSection p{
+    font-size: 30px;
+}
+.pictureSection button{
+    width: 95px;
+    height: 60px;
+    background-color: red;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+.productFeatures{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 50px;
+}
+.features{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+.subclass{
+    background-color: gainsboro;
+    width: 300px;
+    height: 200px;
+    padding: 50px 20px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 5px;
+}
+.pricing{
+    background-color: gainsboro;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 50px;
+    padding: 50px;
+
+
+}
+.pp{
+    background-color: white;
+    width: 300px;
+    height: 200px;
+    padding: 50px 20px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 5px;
+}
+.pp button ,.formfilling button{
+    width: 95px;
+    background-color: red;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    padding: 20px;
+}
+.form ,.formfilling{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+.a{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+
+}
+.a input{
+    border: 2px solid black;
+    width: 500px;
+    height: 40px;
+}
+.a textarea{
+    border: 2px solid black;
+    width: 500px;
+    height: 80px;
+
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(9, 9, 90);
+    padding: 30px;
+    width: 100%;
+    color: white;
+
+}
+@media (max-width:1000px){
+  .a input, .a textarea {
+    width: 200px;
+  }
+  
+}
+@media (max-width:950px){
+    .features{
+        flex-direction: column;
+    }
+    .formfilling{
+        flex-direction: column;
+    }
+}

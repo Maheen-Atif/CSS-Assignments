@@ -1,0 +1,20 @@
+
+.abc{
+    width: 200px;
+    height: 500px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(1, 0, 0, 0.5);
+    text-align: center;
+    border-radius: 25px;
+    
+    
+}
+.def{
+    background-color: blue;
+    color: white;
+    margin: auto;
+    text-align: center;
+}

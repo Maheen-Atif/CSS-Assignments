@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header{
+    background-color: blue;
+    color: white;
+    display: flex;              
+    justify-content: space-between; 
+    padding: 20px 30px;
+}
+.header h3{
+    margin: 0;
+}
+.header ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    list-style-type: none;
+    gap: 20px;
+}
+.header ul li {
+    cursor: pointer;                    
+    padding: 5px 10px;                  
+   
+}
+.header ul li:hover {
+    background-color: rgba(158, 4, 4, 0.2); 
+    border-radius: 5px;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 200px;
+    background-color: rgb(70, 107, 33);
+    color: white;
+}
+.hero button{
+    margin-top: 20px;
+    height: 50px;
+    width: 90px;
+    background-color: red;
+    border: 0.2px solid black;
+    color: white;
+    cursor: pointer;
+
+    border-radius: 8px;
+}
+.hero button:hover{
+    background-color: brown;
+}
+.section{
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px 20px;
+}
+.section h3,.team h3{
+    
+    width: 200px;
+    height: 70px;
+    border-radius: 3px;
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+}
+.section h3:hover{
+    background-color: orchid;
+
+}
+.team h3{
+    
+    width: 200px;
+    height: 70px;
+    border-radius: 3px;
+    display: flex;
+    background-color: green;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+}
+
+.team{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px 20px;
+}
+footer{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

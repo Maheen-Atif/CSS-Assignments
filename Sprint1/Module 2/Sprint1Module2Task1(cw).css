@@ -1,0 +1,28 @@
+body{
+    background-color: aliceblue;
+}
+h1{
+    background-color: blue;
+    text-align: center;
+    border-bottom: 8px solid black;
+    box-shadow: 5px 5px 10px gray;
+    margin-top: 20px;
+
+}
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    
+}
+#second{
+    border: 2px dashed red;
+    background-color: white;
+    text-align: center;
+    color: blue;
+}
+#first{
+    color: green;
+    
+    padding-top: 20px;
+    padding-bottom: 20px;
+}

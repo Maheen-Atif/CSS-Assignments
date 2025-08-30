@@ -1,0 +1,42 @@
+.abcd{
+    border: 3px solid black;
+    background-color: black;
+    color: white; 
+
+}
+li{
+    display: inline;
+    padding-left: 22px;
+
+}
+.containr{
+    width: 1350px;
+    height: 150px;
+    border:2px solid black;
+    padding-top: 19px;
+    padding-left: 19px;
+    margin-top: 22px;
+    margin-left: 22px;
+    
+}
+.def{
+    width: 300px;
+    height: 250px;
+    border:2px solid black;
+    margin-top: 22px;
+    margin-left: 22px;
+    padding-top: 19px;
+    padding-left: 19px;
+
+
+}
+.bbb{
+    text-align: center;
+    margin-top: 19px;
+    border: 3px solid black;
+    background-color: black;
+    color: white
+    
+    
+
+}

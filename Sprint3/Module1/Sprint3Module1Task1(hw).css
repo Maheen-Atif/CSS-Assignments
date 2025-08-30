@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(https://plus.unsplash.com/premium_photo-1701090936614-c1bff6883b73?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c2ltcGxlJTIwZ3JleSUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D);
+    background-size: cover;     
+    background-repeat: no-repeat;
+ 
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(50, 50, 153);
+    align-items: center;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    z-index: 1;
+}
+img{
+    border-radius: 50%;
+}
+.help{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    bottom: 6px;
+    right: 6px;
+    border: none;
+    background-color: blue;
+    color: white;
+    z-index: 1;
+}
+section{
+    position: static;
+}
+.first{
+    border-left:5px solid blue;
+    
+    width: 500px;
+    height: 100px;
+    background-color: lightblue;
+    padding: 10px;
+    
+
+}
+.a,.b,.c{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    padding-top: 20px;
+    padding-bottom: 25px;
+    position: relative;
+    gap: 30px;
+}
+.second{
+    
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+
+}
+.second img{
+    position: absolute;
+    top: -20px;
+    border: 2px solid white;
+}
+.abc{
+    position: absolute;
+    top: 22px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    left: 57%;                  
+
+    
+
+    background-color: red;
+    color: white;
+
+}
+.details{
+    width: 100px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+}
+.third{
+    width:700px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+    border-radius: 8px;
+}
+@media (max-width:400px){
+    .abc{
+        left:65%;
+    }
+}

@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header{
+    background-color: rgb(11, 11, 85);
+    color: white;
+    display: flex;              
+    justify-content: space-between; 
+    padding: 20px 30px;
+    
+}
+.header h3{
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.header a:hover {
+    background-color: rgba(158, 4, 4, 0.2); 
+    border-radius: 5px;
+}
+.header a{
+    text-decoration: none;
+    color: white;
+}
+.first{
+    background-color: gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.container{
+    background-color: grey;
+    height: 200px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 40px;
+    margin: 20px;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.container button{
+    background-color: yellow;
+    font-weight: 700;
+    border: none;
+    height: 30px;
+    width: 150px;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+.second{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+}
+.Services1{
+    border: 5px solid white;
+    background-color: white;
+    width: 300px;
+    height: 265px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 5px 5px 10px gray;
+}
+.Services1 img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+#text{
+    text-align: center;
+    color: rgb(88, 88, 206);
+    font-weight: bold;
+
+}
+.Services1 p{
+    margin-top: 10px;
+}
+.customers{
+    background-color: aqua;
+    text-align: center;
+    padding: 30px;
+}
+.customers img{
+    width: 50%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    
+
+}
+footer,footer .special{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.special a{
+    color: yellow;
+    text-decoration: none;
+}
+.special a:hover{
+    color: aqua;
+
+}
+@media(max-width:400px){
+    .container{
+        width: 200px;
+        text-align: center;
+    }
+    
+}
+@media (max-width:1000px){
+    .second{
+        flex-direction: column;
+    }
+
+}
+@media (min-width:500px){
+    .icon{
+        display: none;
+    }
+}
+@media(max-width:501px){
+    .icon{
+        display: inline-block;
+
+    }
+    .navbar{
+        display: none;
+    }
+}
+
+
